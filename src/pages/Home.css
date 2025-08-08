@@ -1,0 +1,33 @@
+.container {
+  padding: 20px;
+  max-width: 600px;
+  margin: 40px auto;
+  text-align: center;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #333;
+}
+
+body {
+  background-color: #e6f0fa;
+}
+
+.title {
+  margin-bottom: 30px;
+  font-weight: 700;
+  font-size: 2.2rem;
+}
+
+.loading {
+  margin-top: 20px;
+  font-weight: 600;
+}
+
+.result {
+  margin-top: 20px;
+  background-color: #e0e7ff;
+  padding: 15px;
+  border-radius: 8px;
+  white-space: pre-wrap;
+  font-weight: 600;
+  color: #2563eb;
+}
