@@ -1,5 +1,5 @@
 export async function getGptResponse(prompt) {
-  const response = await fetch('http://13.209.77.126:8080/api/naming', {
+  const response = await fetch('/api/naming', {
     method: 'POST',
     headers: {
       'Content-Type': 'application/json'
