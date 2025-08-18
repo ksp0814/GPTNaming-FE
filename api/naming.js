@@ -4,7 +4,7 @@ export default async function handler(req, res) {
     return;
   }
   try {
-    const backendRes = await fetch('https://13.209.77.126:8080/api/naming', {
+    const backendRes = await fetch('http://13.209.77.126:8080/api/naming', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify(req.body),
