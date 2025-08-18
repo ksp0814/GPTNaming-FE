@@ -1,5 +1,8 @@
 {
   "rewrites": [
-    { "source": "/api/naming", "destination": "/api/naming.js" }
+    {
+      "source": "/api/(.*)",
+      "destination": "http://13.209.77.126:8080/api/$1"
+    }
   ]
 }
