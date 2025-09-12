@@ -24,6 +24,7 @@
 
 <div align = "center">
 <img src="images/mockup.png" alt="서비스 화면" width="400"/>
+<img src="images/mockup_2.png" alt="서비스 화면" width="400"/>
 </div>
 
 1. **설명(description)**을 입력합니다.  
