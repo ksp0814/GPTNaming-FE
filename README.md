@@ -55,6 +55,6 @@
 
 <div align="center">
 
-[![stackticon](https://firebasestorage.googleapis.com/v0/b/stackticon-81399.appspot.com/o/images%2F1757661296706?alt=media&token=faf730ff-3dbb-43a7-9b43-87048feceb83)](https://github.com/msdio/stackticon)
+[![stackticon](https://firebasestorage.googleapis.com/v0/b/stackticon-81399.appspot.com/o/images%2F1757661937961?alt=media&token=2e08a4d2-7485-4e2a-a47d-9ac57ace22ca)](https://github.com/msdio/stackticon)
 
 </div>
