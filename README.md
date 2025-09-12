@@ -1,70 +1,47 @@
-# Getting Started with Create React App
+코드 네이밍 서비스 📝
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+프로그래밍 시 변수, 함수, 클래스 등의 이름을 쉽고 빠르게 생성할 수 있는 코드 네이밍 도우미 서비스입니다.
+설명(Description)을 입력하면, 선택한 타입(Type), 언어(Language), **네이밍 컨벤션(Naming Convention)**에 맞는 이름을 자동으로 생성해줍니다.
 
-## Available Scripts
+🚀 기능 (Features)
 
-In the project directory, you can run:
+✏️ 설명 기반 네이밍: 설명(Description)에 원하는 기능을 적으면 자동으로 변수/함수/클래스 이름을 추천합니다.
 
-### `npm start`
+🔧 타입 선택: 변수(variable), 함수(function), 클래스(class) 등 선택 가능.
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+🌐 언어 지원: Java, Python, JavaScript 등 주요 언어 지원.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+🎨 네이밍 컨벤션: camelCase, PascalCase, snake_case 등 컨벤션 선택 가능.
 
-### `npm test`
+⚡ 간단한 UI: 직관적인 폼 입력과 버튼 클릭으로 이름 생성.
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+🖥️ 사용 방법 (Usage)
 
-### `npm run build`
+설명(description)을 입력합니다.
+예: "사용자 이메일을 저장하는 변수"
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+타입(type)을 선택합니다.
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+변수(variable)
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+함수(function)
 
-### `npm run eject`
+클래스(class)
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+언어(language)를 선택합니다.
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+Java
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+Python
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+JavaScript
 
-## Learn More
+네이밍 컨벤션(namingConvention)을 선택합니다.
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+camelCase
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+PascalCase
 
-### Code Splitting
+snake_case
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+이름 생성 버튼을 클릭하면 자동으로 이름이 생성됩니다.
