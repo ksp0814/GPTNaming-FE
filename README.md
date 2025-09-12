@@ -8,6 +8,7 @@
 ## 🌐 서비스 바로가기
 [![서비스 이용하기](https://img.shields.io/badge/서비스_이용하기-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://gpt-naming-fe.vercel.app/)
 
+![서비스 목업](images/mockup.png)
 ---
 
 ## 🚀 기능 (Features)
