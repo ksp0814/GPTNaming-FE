@@ -47,3 +47,6 @@
 
 5. **이름 생성 버튼**을 클릭하면 자동으로 이름이 생성됩니다.
 
+## 🛠 기술 스택 (Tech Stack)
+
+[![stackticon](https://firebasestorage.googleapis.com/v0/b/stackticon-81399.appspot.com/o/images%2F1757661296706?alt=media&token=faf730ff-3dbb-43a7-9b43-87048feceb83)](https://github.com/msdio/stackticon)
