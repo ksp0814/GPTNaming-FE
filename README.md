@@ -35,4 +35,8 @@
    - PascalCase  
    - snake_case  
 
-5. **이름 생성 버튼**을 클릭하면 자동으로 이름이 생성됩니다.  
+5. **이름 생성 버튼**을 클릭하면 자동으로 이름이 생성됩니다.
+
+## 🌐 서비스 바로가기
+[![서비스 이용하기](https://img.shields.io/badge/서비스_이용하기-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://gpt-naming-fe.vercel.app/)
+
