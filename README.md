@@ -5,6 +5,11 @@
 
 ---
 
+## 🌐 서비스 바로가기
+[![서비스 이용하기](https://img.shields.io/badge/서비스_이용하기-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://gpt-naming-fe.vercel.app/)
+
+---
+
 ## 🚀 기능 (Features)
 
 - ✏️ **설명 기반 네이밍**: 설명(Description)에 원하는 기능을 적으면 자동으로 변수/함수/클래스 이름을 추천합니다.  
@@ -17,26 +22,22 @@
 
 ## 🖥️ 사용 방법 (Usage)
 
-1. 설명(description)을 입력합니다.  
+1. **설명(description)**을 입력합니다.  
    예: `"사용자 이메일을 저장하는 변수"`  
 
-2. 타입(type)을 선택합니다.  
+2. **타입(type)**을 선택합니다.  
    - 변수(variable)  
    - 함수(function)  
    - 클래스(class)  
 
-3. 언어(language)를 선택합니다.  
+3. **언어(language)**를 선택합니다.  
    - Java  
    - Python  
    - JavaScript  
 
-4. 네이밍 컨벤션(namingConvention)을 선택합니다.  
+4. **네이밍 컨벤션(namingConvention)**을 선택합니다.  
    - camelCase  
    - PascalCase  
    - snake_case  
 
-5. **이름 생성 버튼**을 클릭하면 자동으로 이름이 생성됩니다.
-
-## 🌐 서비스 바로가기
-[![서비스 이용하기](https://img.shields.io/badge/서비스_이용하기-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://gpt-naming-fe.vercel.app/)
-
+5. **이름 생성 버튼**을 클릭하면 자동으로 이름이 생성됩니다.  
