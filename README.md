@@ -8,7 +8,6 @@
 ## 🌐 서비스 바로가기
 [![서비스 이용하기](https://img.shields.io/badge/서비스_이용하기-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://gpt-naming-fe.vercel.app/)
 
-![서비스 목업](images/mockup.png)
 ---
 
 ## 🚀 기능 (Features)
@@ -22,6 +21,9 @@
 ---
 
 ## 🖥️ 사용 방법 (Usage)
+
+<img src="images/mockup.png" alt="서비스 화면" width="400"/>
+
 
 1. **설명(description)**을 입력합니다.  
    예: `"사용자 이메일을 저장하는 변수"`  
