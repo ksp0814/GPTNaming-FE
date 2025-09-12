@@ -23,9 +23,8 @@
 ## 🖥️ 사용 방법 (Usage)
 
 <div align = "center">
-
 <img src="images/mockup.png" alt="서비스 화면" width="400"/>
-
+</div>
 
 1. **설명(description)**을 입력합니다.  
    예: `"사용자 이메일을 저장하는 변수"`  
@@ -46,4 +45,4 @@
    - snake_case  
 
 5. **이름 생성 버튼**을 클릭하면 자동으로 이름이 생성됩니다.
-6. </div>
+
