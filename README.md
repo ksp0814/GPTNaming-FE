@@ -22,6 +22,8 @@
 
 ## 🖥️ 사용 방법 (Usage)
 
+<div align = "center">
+
 <img src="images/mockup.png" alt="서비스 화면" width="400"/>
 
 
@@ -43,4 +45,5 @@
    - PascalCase  
    - snake_case  
 
-5. **이름 생성 버튼**을 클릭하면 자동으로 이름이 생성됩니다.  
+5. **이름 생성 버튼**을 클릭하면 자동으로 이름이 생성됩니다.
+6. </div>
